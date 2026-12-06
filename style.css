@@ -1,0 +1,60 @@
+/* SMIU Bites custom stylesheet */
+:root { --navy: #17243b; --orange: #ffbd45; --purple: #7772df; --muted: #788397; }
+* { box-sizing: border-box; }
+body { background: #fbfcff; color: var(--navy); font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+.site-nav { background: var(--navy); }
+.navbar-brand { letter-spacing: -.5px; font-size: 1.35rem; }
+.navbar-brand span, .site-footer strong span { color: var(--orange); }
+.nav-link { color: rgba(255,255,255,.76) !important; }
+.nav-link:hover { color: white !important; }
+.hero { color: white; background: linear-gradient(120deg, #17243b 0%, #343d68 100%); overflow: hidden; }
+.hero-tag, .eyebrow { font-size: .7rem; font-weight: 800; letter-spacing: 1.5px; color: #7772df; }
+.hero-tag { color: #ffcf7b; }
+.hero h1 { line-height: 1.05; letter-spacing: -2px; }
+.hero h1 span { color: var(--orange); }
+.hero .lead { color: rgba(255,255,255,.75); max-width: 570px; font-size: 1.05rem; }
+.hero-highlight { padding: 2rem; border-radius: 24px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16); box-shadow: 0 20px 55px rgba(0,0,0,.15); }
+.food-emoji { font-size: clamp(2.7rem, 6vw, 4.2rem); margin-bottom: 1.2rem; }
+.hero-chip { display: inline-block; padding: .5rem .85rem; border-radius: 30px; background: rgba(255,189,69,.16); color: #ffcf7b; font-size: .8rem; }
+.student-panel, .cart-card, .menu-tools, .how-card { background: white; border: 1px solid #e9edf4; border-radius: 18px; box-shadow: 0 8px 28px rgba(25,40,75,.045); }
+.student-panel { padding: 1.4rem; }
+.form-control, .form-select { min-height: 44px; border-color: #e1e6ef; border-radius: 10px; }
+.form-control:focus, .form-select:focus { border-color: #918ce8; box-shadow: 0 0 0 .2rem rgba(119,114,223,.13); }
+.menu-tools { padding: .8rem; }
+.food-card { height: 100%; overflow: hidden; border: 1px solid #e9edf4; border-radius: 17px; background: white; box-shadow: 0 7px 24px rgba(25,40,75,.04); transition: transform .2s ease, box-shadow .2s ease; }
+.food-card:hover { transform: translateY(-3px); box-shadow: 0 13px 30px rgba(25,40,75,.09); }
+.food-art { height: 135px; display: grid; place-items: center; font-size: 4.2rem; background: linear-gradient(135deg, #fff5df, #f0efff); }
+.food-info { padding: 1rem; }
+.food-category { color: var(--purple); text-transform: uppercase; letter-spacing: 1px; font-size: .65rem; font-weight: 800; }
+.food-name { font-size: 1rem; font-weight: 800; margin: .35rem 0; }
+.food-description { color: var(--muted); font-size: .78rem; min-height: 38px; }
+.food-price { font-weight: 800; font-size: .95rem; }
+.add-btn { border: 0; background: var(--navy); color: white; border-radius: 30px; padding: .48rem .8rem; font-size: .78rem; font-weight: 700; }
+.add-btn:hover { background: #303e5d; }
+.cart-card { padding: 1.3rem; position: sticky; top: 88px; }
+.cart-badge { border-radius: 30px; background: #fff4df; color: #9b6711; font-size: .75rem; font-weight: 800; padding: .4rem .7rem; }
+.cart-icon { font-size: 2.5rem; }
+.cart-row { padding: .85rem 0; border-bottom: 1px solid #edf0f5; }
+.cart-row:last-child { border-bottom: 0; }
+.cart-item-name { font-weight: 750; font-size: .88rem; }
+.cart-item-sub { color: var(--muted); font-size: .75rem; }
+.quantity-controls { display: flex; align-items: center; gap: .5rem; }
+.quantity-btn { border: 1px solid #e3e7ef; background: white; width: 27px; height: 27px; border-radius: 8px; font-weight: 800; }
+.remove-btn { border: 0; background: transparent; color: #d45b62; font-size: .75rem; padding: 0; }
+.cart-summary { border-top: 1px solid #e9edf4; font-size: .88rem; }
+.total-line { border-top: 1px dashed #dfe4ed; font-size: 1.08rem; }
+.total-line strong:last-child { color: #514dc1; }
+.btn-warning { background: var(--orange); border-color: var(--orange); color: #202b40; font-weight: 750; }
+.btn-warning:hover { background: #f0aa2f; border-color: #f0aa2f; }
+.how-card { padding: 1.25rem; height: 100%; }
+.how-card > span { color: var(--purple); font-size: .8rem; font-weight: 900; }
+.site-footer { background: var(--navy); color: white; margin-top: 2rem; }
+.success-icon { width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; margin: auto; background: #e7f8ee; color: #218a54; font-size: 2rem; font-weight: 800; }
+.message-error { color: #cf4654; }
+.message-success { color: #218a54; }
+@media (max-width: 575.98px) {
+  .hero h1 { font-size: 2.7rem; }
+  .hero-highlight { padding: 1.4rem; }
+  .student-panel { padding: 1.1rem; }
+  .cart-card { position: static; }
+}
